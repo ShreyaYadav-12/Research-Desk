@@ -130,3 +130,7 @@ Deploy on [Streamlit Community Cloud](https://research-desk-19.streamlit.app/):
    ```toml
    OPENAI_API_KEY = "sk-your-openai-key"
    ```
+
+## Project Demo Video
+
+[Click here to watch the demo video](https://drive.google.com/file/d/1zJHCE0MWULRLOrClgVy9xaQCOLTzC5xP/view?usp=sharing)
